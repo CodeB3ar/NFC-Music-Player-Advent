@@ -24,7 +24,7 @@ I made the board a snowman from two circles (116.12 × 80.08 mm) to match the Ch
 
 ## Bill of Materials (BOM)
 
-The JLCPCB export is in [`production/bom.csv`](production/bom.csv). The pick-and-place file is `production/positions.csv`, and the Gerbers are in `production/NFC_business_card_PCB.zip`.
+The JLCPCB export is in [`production/bom.csv`](production/bom.csv). The pick-and-place file is `production/positions.csv`, and the Gerbers are in `production/gerbers.zip`.
 
 | Designator | Footprint | Qty | Value | LCSC Part # |
 | --- | --- | --- | --- | --- |
@@ -54,5 +54,5 @@ For assembly, Economic PCBA does not support a white solder mask. With Standard 
 
 - `NFC-business-card-PCB.kicad_sch` and `.kicad_pcb` — KiCad 10 project
 - `libraries/` — custom symbol, footprint, and 3D model
-- `production/` — Gerber zip, `bom.csv`, `positions.csv`, `designators.csv`, and `netlist.ipc`
+- `production/` — `gerbers.zip`, `bom.csv`, `positions.csv`, `designators.csv`, and `netlist.ipc`
 - `images/` — schematic, PCB, and 3D views exported from KiCad 10
